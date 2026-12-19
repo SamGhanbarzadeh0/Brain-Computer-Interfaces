@@ -34,15 +34,147 @@ Notebook 04 extends CSP to six overlapping frequency bands between 8 and 30 Hz. 
 
 Notebook 05 asks how much of the original 59-electrode montage is needed for decoding. Five channel-selection methods compare budgets of 8, 16 and 32 electrodes. The selected montage is referenced again before CSP, so held-out features do not depend on discarded electrodes. Training-label shuffles, random 16-electrode subsets and Jaccard overlap across folds help distinguish decoding performance from the reproducibility of the channel selections.
 
-## Selected results
+## Results
 
-Across the 30 classifiers, the five spectral and temporal methods have mean human-recording balanced accuracies between 82.04% and 89.06%; the five sparse and channel-selection methods range from 84.61% to 86.12%. These are descriptive averages across classifiers and participants, not estimates of performance for a model chosen after inspecting the test data.
+The tables below are calculated from the numerical results included in the repository. Unless stated otherwise, decoding results refer to the four human participants at 100 Hz. The three artificial recordings have separate summaries in the result directories. Balanced accuracy (BAcc) is the mean of the two class recalls. Values from the 30-classifier comparisons are descriptive averages over classifiers, not estimates for a classifier selected after examining the outer test folds.
 
-![Balanced accuracy profiles of spectral and temporal CSP methods](Figures/N04/N04_BCI_MI_Human_All30_Profiles.png)
+### Data quality and preprocessing (N00–N01)
 
-![Frequency of selected electrode counts across folds](Figures/N05/N05_BCI_MI_Selected_K_Frequency.png)
+Each of the seven recordings provides 200 balanced trials, with 100 trials in each class. All 1,400 trials at each source rate are retained for the main analysis. At 100 Hz, the epoch checks find no non-finite samples, flat channels or integer-extreme trials. The amplitude screening at 1,000 Hz flags 14 human trials, without excluding them from the main comparisons.
 
-The complete [numerical tables](Results/) and [figures](Figures/) are organized by notebook from N00 through N05. Fold-wise predictions, model selections, calibration experiments and controls are retained alongside the summary metrics.
+| Recording | Imagery pair | Retained trials per source rate | Flags at 100 Hz | Flags at 1,000 Hz |
+| --- | --- | ---: | ---: | ---: |
+| a | Left hand / foot | 200 | 0 | 6 |
+| b | Left hand / right hand | 200 | 0 | 1 |
+| f | Left hand / foot | 200 | 0 | 0 |
+| g | Left hand / right hand | 200 | 0 | 7 |
+| c, d, e (artificial) | Left hand / right hand | 600 | 0 | 0 |
+
+Numerical sources: [recording qualification](Results/N00/N00_BCI_MI_Subject_Qualification.csv) and [preprocessing quality control](Results/N01/N01_BCI_MI_Subject_QC.csv).
+
+![Source recording qualification](Figures/N00/N00_BCI_MI_Source_Qualification.png)
+
+![Amplitude screening by recording and source rate](Figures/N01/N01_BCI_MI_Artifact_Flags.png)
+
+![Spectral quality control after preprocessing](Figures/N01/N01_BCI_MI_Spectral_QC.png)
+
+### Classical CSP and the calibration budget (N02)
+
+CSP with shrinkage LDA is compared with channel log-variance features. The 1,000 Hz column uses the same 8–30 Hz passband and resampling protocol rather than a wider frequency range.
+
+| Participant | Log-variance + LDA, 100 Hz (%) | CSP + LDA, 100 Hz (%) | CSP + LDA, 1,000 Hz source (%) |
+| --- | ---: | ---: | ---: |
+| a | 86.00 | 91.00 | 88.50 |
+| b | 76.50 | 82.50 | 83.50 |
+| f | 85.00 | 92.00 | 92.00 |
+| g | 89.50 | 96.00 | 96.50 |
+
+Source: [outer-fold subject summaries](Results/N02/N02_BCI_MI_Subject_Summary.csv). The separate 30-classifier experiment uses two fixed CSP filter pairs and has a mean human BAcc of 86.79%.
+
+![Thirty-classifier comparison using classical CSP](Figures/N02/N02_BCI_MI_Classifier_Benchmark_All30_Human.png)
+
+The calibration analysis fixes two CSP filter pairs and repeats each smaller training subset three times in each outer fold. Spatial-filter and spatial-pattern overlap are measured relative to a full-training-set estimate, not to an anatomical ground truth.
+
+| Trials per class | Mean BAcc (%) | Filter subspace overlap | Pattern subspace overlap |
+| ---: | ---: | ---: | ---: |
+| 10 | 69.25 | 0.292 | 0.506 |
+| 20 | 75.92 | 0.386 | 0.564 |
+| 40 | 81.46 | 0.552 | 0.662 |
+| 60 | 84.13 | 0.746 | 0.809 |
+| 80 | 87.50 | 1.000 | 1.000 |
+
+Source: [calibration curves](Results/N02/N02_BCI_MI_Calibration_Curves.csv). The overlap values at 80 trials per class are identities by construction. The fixed-pair calibration protocol differs from the tuned-pair baseline above.
+
+![Decoding performance as the calibration set increases](Figures/N02/N02_BCI_MI_CSP_Calibration_Curves.png)
+
+![Spatial-pattern subspace overlap with the full training estimate](Figures/N02/N02_BCI_MI_CSP_Pattern_Subspace_Overlap.png)
+
+### Regularized spatial filters (N03)
+
+Covariance regularization changes either the class covariance estimates or the spatial-filter objective. The table averages each method over all 30 classifiers; the classical CSP reference is the one used inside Notebook 03.
+
+| Spatial-filter method | Balanced accuracy (%) | Macro-F1 (%) | ROC-AUC | Average precision |
+| --- | ---: | ---: | ---: | ---: |
+| Classical CSP reference | 86.85 | 86.79 | 0.927 | 0.919 |
+| R-CSP (Lu et al.) | 87.64 | 87.55 | 0.934 | 0.929 |
+| TRCSP | 85.90 | 85.74 | 0.925 | 0.921 |
+| WTRCSP | 86.33 | 86.24 | 0.927 | 0.924 |
+| Trial-covariance shrinkage | 87.58 | 87.51 | 0.933 | 0.927 |
+
+Source: [human diagnostic summary](Results/N03/N03_BCI_MI_Diagnostics_Human_Summary.csv).
+
+![Balanced accuracy across regularized CSP and classifier combinations](Figures/N03/N03_BCI_MI_Human_CSP_Classifier_Heatmap.png)
+
+![Regularized decoding under different calibration sizes](Figures/N03/N03_BCI_MI_Nested_LowCalibration_BAcc.png)
+
+The donor-transfer analysis distinguishes the use of correctly labeled donor trials from sham-label transfer and from training without transfer. The following averages use the four human participants and the two classifier choices in the donor control.
+
+| Method | No transfer BAcc (%) | Sham labels BAcc (%) | True donor BAcc (%) | True minus sham (pp) |
+| --- | ---: | ---: | ---: | ---: |
+| R-CSP (Lu et al.) | 87.44 | 87.57 | 88.63 | 1.05 |
+| WTRCSP | 86.56 | 87.14 | 87.94 | 0.80 |
+
+Source: [donor-transfer subject contrasts](Results/N03/N03_BCI_MI_Donor_Transfer_Subject_Contrasts.csv).
+
+![Donor transfer and label controls](Figures/N03/N03_BCI_MI_Donor_Transfer_Controls.png)
+
+### Spectral and temporal CSP (N04)
+
+The filter-bank methods combine evidence from overlapping frequency bands. The delayed and FIR methods instead expand the temporal representation before fitting spatial filters. The trial-shrinkage filter-bank variant has the largest mean BAcc in this table; the result alone does not establish a statistically significant advantage.
+
+| Spatial-filter method | Balanced accuracy (%) | Macro-F1 (%) | ROC-AUC | Average precision |
+| --- | ---: | ---: | ---: | ---: |
+| FBCSP (MIBIF) | 87.91 | 87.90 | 0.940 | 0.940 |
+| SBCSP | 88.58 | 88.56 | 0.943 | 0.945 |
+| Delayed CSSP | 82.04 | 82.00 | 0.875 | 0.868 |
+| FIR CSSSP (8 taps) | 84.35 | 84.29 | 0.900 | 0.898 |
+| Trial-shrinkage FBCSP | 89.06 | 89.05 | 0.951 | 0.946 |
+
+Source: [human classifier summary](Results/N04/N04_BCI_MI_Human_Classifier_Summary.csv). The ROC and precision-recall scores are calculated within held-out folds before averaging.
+
+![Classifier profiles for the five spectral and temporal CSP methods](Figures/N04/N04_BCI_MI_Human_All30_Profiles.png)
+
+![Receiver operating characteristic curves for eight primary classifiers](Figures/N04/N04_BCI_MI_Primary8_ROC.png)
+
+![Training-fold feature selections across overlapping frequency bands](Figures/N04/N04_BCI_MI_TrainingOnly_Selected_Bands.png)
+
+### Sparse CSP and electrode selection (N05)
+
+Electrode selection evaluates whether classification can be maintained after reducing the sensor montage. Each training fold selects among 8, 16 and 32 electrodes. Re-referencing on the selected montage allows the retained sensors to supply the held-out features without using discarded electrodes.
+
+| Spatial-filter method | Balanced accuracy (%) | Macro-F1 (%) | ROC-AUC | Average precision |
+| --- | ---: | ---: | ---: | ---: |
+| Univariate ranking | 86.13 | 86.00 | 0.917 | 0.911 |
+| CSP filter ranking | 85.85 | 85.76 | 0.918 | 0.909 |
+| Recursive elimination | 84.92 | 84.78 | 0.908 | 0.903 |
+| Group-IRLS | 85.65 | 85.57 | 0.919 | 0.910 |
+| Smooth L1/L2 CSP | 84.61 | 84.51 | 0.909 | 0.909 |
+
+Source: [human classifier summary](Results/N05/N05_BCI_MI_Human_All30_Summary.csv).
+
+The table below separates the sensor budget chosen by inner validation from the fixed 16-electrode control. Budget counts use 20 human outer-training folds per method. Selection stability is the average pairwise Jaccard overlap, with a matched random-set expectation. The fixed-budget comparison uses shrinkage LDA and five random 16-electrode sets per outer fold.
+
+| Selection method | K = 8 | K = 16 | K = 32 | Jaccard | Random expectation | Selected K = 16 BAcc (%) | Random K = 16 BAcc (%) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Univariate ranking | 3 | 8 | 9 | 0.526 | 0.217 | 87.13 | 81.75 |
+| CSP filter ranking | 3 | 1 | 16 | 0.572 | 0.299 | 85.50 | 81.75 |
+| Recursive elimination | 4 | 6 | 10 | 0.452 | 0.216 | 85.50 | 81.75 |
+| Group-IRLS | 3 | 7 | 10 | 0.446 | 0.232 | 85.50 | 81.75 |
+| Smooth L1/L2 CSP | 1 | 6 | 13 | 0.409 | 0.281 | 77.13 | 81.75 |
+
+Sources: [selected electrodes](Results/N05/N05_BCI_MI_Selected_Sensors.csv), [selection stability](Results/N05/N05_BCI_MI_Subspace_Selection_Stability.csv) and [random-channel control](Results/N05/N05_BCI_MI_Random_Channel_Control.csv).
+
+![Frequency of the selected channel budgets](Figures/N05/N05_BCI_MI_Selected_K_Frequency.png)
+
+![Electrode selection frequencies for human recordings](Figures/N05/N05_BCI_MI_Human_Selected_Channel_Frequencies.png)
+
+![Observed and random-expected selection stability](Figures/N05/N05_BCI_MI_Selection_Stability_vs_Random.png)
+
+![Selected compared with random 16-electrode montages](Figures/N05/N05_BCI_MI_Selected_vs_Random_Channels_K16.png)
+
+![Sensitivity to calibration size with the classical CSP reference](Figures/N05/N05_BCI_MI_LowCalibration_With_N02_Reference.png)
+
+All fold-wise metrics, predictions, selected parameters, and additional diagnostic plots are retained in [Results](Results/) and [Figures](Figures/), organized by notebook (N00–N05).
 
 ## Data and execution
 

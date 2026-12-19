@@ -1,0 +1,8 @@
+/Data/
+/Results/N00/Cached Epochs/
+/Results/N01/Cached Epochs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store

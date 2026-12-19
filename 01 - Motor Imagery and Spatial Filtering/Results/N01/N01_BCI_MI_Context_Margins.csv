@@ -1,0 +1,15 @@
+subject,sampling_hz,min_intertrial_gap_seconds,first_precontext_seconds,last_postcontext_seconds,context_pad_seconds,overlaps_annotated_trials
+a,100,4.0,20.9,4.11,1.0,False
+b,100,3.99,20.84,4.09,1.0,False
+c,100,4.0,21.06,3.54,1.0,False
+d,100,3.99,20.94,3.86,1.0,False
+e,100,3.99,20.91,1.28,1.0,False
+f,100,4.0,20.9,4.11,1.0,False
+g,100,3.97,20.91,4.07,1.0,False
+a,1000,4.0,20.912,4.1,1.0,False
+b,1000,3.987,20.845,4.077,1.0,False
+c,1000,3.999,21.064,3.541,1.0,False
+d,1000,3.991,20.944,3.85,1.0,False
+e,1000,4.0,20.92,1.269,1.0,False
+f,1000,4.0,20.909,4.099,1.0,False
+g,1000,3.968,20.923,4.065,1.0,False

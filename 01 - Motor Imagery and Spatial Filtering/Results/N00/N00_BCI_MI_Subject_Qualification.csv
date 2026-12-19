@@ -1,0 +1,8 @@
+subject,task_negative_1,task_positive_1,sampling_hz,recording_samples,channels,trials,negative_trials,positive_trials,epoch_samples,raw_dtype,nonfinite_epoch_values,trials_with_flat_channel,trials_with_integer_extreme,recording_type
+a,left,foot,100,190594,59,200,100,100,400,int16,0,0,0,human
+b,left,right,100,190594,59,200,100,100,400,int16,0,0,0,human
+c,left,right,100,190549,59,200,100,100,400,int16,0,0,0,synthetic
+d,left,right,100,190473,59,200,100,100,400,int16,0,0,0,synthetic
+e,left,right,100,190329,59,200,100,100,400,int16,0,0,0,synthetic
+f,left,foot,100,190608,59,200,100,100,400,int16,0,0,0,human
+g,left,right,100,190602,59,200,100,100,400,int16,0,0,0,human

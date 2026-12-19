@@ -1,0 +1,176 @@
+subject,recording_type,method,outer_fold,cssp_delay,csssp_selected_C,selected_bands,selected_features,csssp_fir_taps,csssp_optimizers
+a,human,FBCSP_MIBIF,0,,,"[0, 0, 1, 1]","[0, 3, 4, 7]",[],[]
+a,human,FBCSP_MIBIF,1,,,"[0, 0, 1, 1, 3, 3, 4, 4]","[1, 2, 5, 6, 13, 14, 17, 18]",[],[]
+a,human,FBCSP_MIBIF,2,,,"[0, 0, 1, 1, 2, 2, 4, 4]","[1, 2, 5, 6, 9, 10, 17, 18]",[],[]
+a,human,FBCSP_MIBIF,3,,,"[0, 0, 0, 0, 1, 1, 4, 4]","[0, 1, 2, 3, 5, 6, 17, 18]",[],[]
+a,human,FBCSP_MIBIF,4,,,"[0, 0, 1, 1, 4, 4, 4, 4]","[1, 2, 5, 6, 16, 17, 18, 19]",[],[]
+a,human,SBCSP_META,0,,,[],[],[],[]
+a,human,SBCSP_META,1,,,[],[],[],[]
+a,human,SBCSP_META,2,,,[],[],[],[]
+a,human,SBCSP_META,3,,,[],[],[],[]
+a,human,SBCSP_META,4,,,[],[],[],[]
+a,human,CSSP_DELAY,0,2.0,,[],[],[],[]
+a,human,CSSP_DELAY,1,11.0,,[],[],[],[]
+a,human,CSSP_DELAY,2,5.0,,[],[],[],[]
+a,human,CSSP_DELAY,3,6.0,,[],[],[],[]
+a,human,CSSP_DELAY,4,5.0,,[],[],[],[]
+a,human,CSSSP_FIR8_TUNED,0,,0.1,[],[],"[[1.0, -0.0052547265261654475, 0.5372282742082084, 0.002025471599857498, -0.006759642838608193, -0.08568056748680056, -0.3665231289317636, -0.07308480811888105], [1.0, -0.257231248377949, 0.0024632536028390928, 0.00175326070556475, 0.36213629309260903, 0.26800680779448416, -0.40112670662503863, 0.0006780935855909717]]","[{""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.7549008223638022, ""baseline_objective"": -0.733767030346017, ""nfev"": 179, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.7517468213703588, ""baseline_objective"": -0.7089903512323065, ""nfev"": 242, ""nit"": 4, ""message"": ""Optimization terminated successfully.""}]"
+a,human,CSSSP_FIR8_TUNED,1,,0.5,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.9164552325763685, ""baseline_objective"": -0.9173019583225476, ""nfev"": 61, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.6066717977464606, ""baseline_objective"": -0.6070958566204107, ""nfev"": 74, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+a,human,CSSSP_FIR8_TUNED,2,,0.1,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, -0.005218618723397999, 0.668274070999846, 0.26982696622313507, 0.02104786648061885, 0.008638419671760041, -0.0007741402911998346, -0.3470830743384376]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.9223756084032787, ""baseline_objective"": -0.9225445603274347, ""nfev"": 77, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.641221098800403, ""baseline_objective"": -0.611537214540193, ""nfev"": 173, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}]"
+a,human,CSSSP_FIR8_TUNED,3,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.9551584572432033, ""baseline_objective"": -0.9674151088194858, ""nfev"": 51, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.5920913049268676, ""baseline_objective"": -0.6043513318524696, ""nfev"": 59, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+a,human,CSSSP_FIR8_TUNED,4,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.9011614305281898, ""baseline_objective"": -0.9127259166159423, ""nfev"": 52, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.5926167973247397, ""baseline_objective"": -0.6040812394057965, ""nfev"": 57, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+a,human,FB_TRIAL_SHRINK_MIBIF,0,,,"[0, 0, 0, 0, 1, 1]","[0, 1, 2, 3, 4, 7]",[],[]
+a,human,FB_TRIAL_SHRINK_MIBIF,1,,,"[0, 0, 1, 1, 2, 2, 4, 4]","[1, 2, 5, 6, 9, 10, 17, 18]",[],[]
+a,human,FB_TRIAL_SHRINK_MIBIF,2,,,"[0, 0, 1, 1, 2, 2, 4, 4]","[1, 2, 5, 6, 9, 10, 17, 18]",[],[]
+a,human,FB_TRIAL_SHRINK_MIBIF,3,,,"[0, 0, 0, 0, 1, 1, 4, 4]","[0, 1, 2, 3, 5, 6, 17, 18]",[],[]
+a,human,FB_TRIAL_SHRINK_MIBIF,4,,,"[0, 0, 1, 1, 4, 4, 4, 4]","[1, 2, 5, 6, 16, 17, 18, 19]",[],[]
+b,human,FBCSP_MIBIF,0,,,"[1, 1, 2, 2, 3, 3]","[4, 7, 9, 10, 12, 15]",[],[]
+b,human,FBCSP_MIBIF,1,,,"[0, 0, 1, 1]","[0, 3, 4, 7]",[],[]
+b,human,FBCSP_MIBIF,2,,,"[0, 0, 0, 0, 1, 1]","[0, 1, 2, 3, 4, 7]",[],[]
+b,human,FBCSP_MIBIF,3,,,"[0, 0, 1, 1, 4, 4]","[0, 3, 4, 7, 16, 19]",[],[]
+b,human,FBCSP_MIBIF,4,,,"[1, 1, 4, 4, 4, 4]","[4, 7, 16, 17, 18, 19]",[],[]
+b,human,SBCSP_META,0,,,[],[],[],[]
+b,human,SBCSP_META,1,,,[],[],[],[]
+b,human,SBCSP_META,2,,,[],[],[],[]
+b,human,SBCSP_META,3,,,[],[],[],[]
+b,human,SBCSP_META,4,,,[],[],[],[]
+b,human,CSSP_DELAY,0,8.0,,[],[],[],[]
+b,human,CSSP_DELAY,1,12.0,,[],[],[],[]
+b,human,CSSP_DELAY,2,2.0,,[],[],[],[]
+b,human,CSSP_DELAY,3,8.0,,[],[],[],[]
+b,human,CSSP_DELAY,4,8.0,,[],[],[],[]
+b,human,CSSSP_FIR8_TUNED,0,,0.1,[],[],"[[1.0, 0.004891988524216923, 0.6884966601587675, -0.0045482396377980044, -0.007920728510611803, -0.14650093741614964, -0.310440332023099, -0.010131864041696206], [1.0, -0.0005693786448265278, 0.6959593239695773, 0.00677973825176207, -0.00484681420196937, -0.1432794196340892, -0.3135277327511645, -0.07040467957221384]]","[{""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.5962453841468454, ""baseline_objective"": -0.5797288333704868, ""nfev"": 182, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.6588522931598898, ""baseline_objective"": -0.6258385350095174, ""nfev"": 172, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}]"
+b,human,CSSSP_FIR8_TUNED,1,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.5760706542540905, ""baseline_objective"": -0.5887070072740549, ""nfev"": 55, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.6379563049213449, ""baseline_objective"": -0.6433025383665957, ""nfev"": 61, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+b,human,CSSSP_FIR8_TUNED,2,,0.5,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, -0.0009164110658945249, 0.0039300175020676766, 0.003779100377303295, -0.1764766604476678, -0.09547450028687243, -0.010043977342081291, 0.005515999163556051]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.5808553472726872, ""baseline_objective"": -0.5816479934608679, ""nfev"": 72, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.6302041253520062, ""baseline_objective"": -0.6268919337207378, ""nfev"": 141, ""nit"": 2, ""message"": ""Optimization terminated successfully.""}]"
+b,human,CSSSP_FIR8_TUNED,3,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.5785353108608371, ""baseline_objective"": -0.589725422521744, ""nfev"": 56, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.6305859490291911, ""baseline_objective"": -0.6371812941795197, ""nfev"": 60, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+b,human,CSSSP_FIR8_TUNED,4,,0.5,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.005837171734413704, 0.0068960762099277585, 0.0021742859163553646, -0.11301076762643575, -0.1486275247664123, -0.0026482958781651397, -0.0015466764102626072]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.5891209549436335, ""baseline_objective"": -0.5903057503175216, ""nfev"": 72, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.633248701381995, ""baseline_objective"": -0.630586773581736, ""nfev"": 141, ""nit"": 2, ""message"": ""Optimization terminated successfully.""}]"
+b,human,FB_TRIAL_SHRINK_MIBIF,0,,,"[1, 1, 2, 2, 5, 5]","[4, 7, 9, 10, 20, 23]",[],[]
+b,human,FB_TRIAL_SHRINK_MIBIF,1,,,"[0, 0, 1, 1]","[0, 3, 4, 7]",[],[]
+b,human,FB_TRIAL_SHRINK_MIBIF,2,,,"[0, 0, 1, 1]","[0, 3, 4, 7]",[],[]
+b,human,FB_TRIAL_SHRINK_MIBIF,3,,,"[0, 0, 1, 1, 4, 4]","[0, 3, 4, 7, 16, 19]",[],[]
+b,human,FB_TRIAL_SHRINK_MIBIF,4,,,"[0, 0, 1, 1, 5, 5]","[0, 3, 4, 7, 21, 22]",[],[]
+c,synthetic,FBCSP_MIBIF,0,,,"[0, 0, 1, 1]","[0, 3, 4, 7]",[],[]
+c,synthetic,FBCSP_MIBIF,1,,,"[0, 0, 1, 1, 4, 4]","[0, 3, 4, 7, 16, 19]",[],[]
+c,synthetic,FBCSP_MIBIF,2,,,"[0, 0, 1, 1, 3, 3]","[0, 3, 4, 7, 12, 15]",[],[]
+c,synthetic,FBCSP_MIBIF,3,,,"[0, 0, 1, 1]","[0, 3, 4, 7]",[],[]
+c,synthetic,FBCSP_MIBIF,4,,,"[0, 0, 1, 1]","[0, 3, 4, 7]",[],[]
+c,synthetic,SBCSP_META,0,,,[],[],[],[]
+c,synthetic,SBCSP_META,1,,,[],[],[],[]
+c,synthetic,SBCSP_META,2,,,[],[],[],[]
+c,synthetic,SBCSP_META,3,,,[],[],[],[]
+c,synthetic,SBCSP_META,4,,,[],[],[],[]
+c,synthetic,CSSP_DELAY,0,15.0,,[],[],[],[]
+c,synthetic,CSSP_DELAY,1,2.0,,[],[],[],[]
+c,synthetic,CSSP_DELAY,2,15.0,,[],[],[],[]
+c,synthetic,CSSP_DELAY,3,15.0,,[],[],[],[]
+c,synthetic,CSSP_DELAY,4,3.0,,[],[],[],[]
+c,synthetic,CSSSP_FIR8_TUNED,0,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.6360115170087846, ""baseline_objective"": -0.6451266463656754, ""nfev"": 62, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.5681820915434863, ""baseline_objective"": -0.5784070697664591, ""nfev"": 54, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+c,synthetic,CSSSP_FIR8_TUNED,1,,0.0,[],[],"[[1.0, 0.9800659764354369, 0.9625212456466541, 1.1284937858297093, 0.08092242143037055, -0.07449597994006683, -0.0763201063696165, -0.9627923103118328], [1.0, 0.8764326921265134, 0.8885795537990093, 1.1154265630445588, 0.08712633558617544, -0.14001947480576543, 0.00745588986305044, -1.0318382478788428]]","[{""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.7119667378538203, ""baseline_objective"": -0.6478235486118344, ""nfev"": 183, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.6215859474560841, ""baseline_objective"": -0.5746322399308226, ""nfev"": 179, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}]"
+c,synthetic,CSSSP_FIR8_TUNED,2,,0.1,[],[],"[[1.0, 0.002108544537756697, 0.7447401868346739, 0.0848639836245696, 0.003360416430576541, -0.02461089538525208, -0.2600190896113871, -0.22718819001257337], [1.0, -0.00024229008593669096, 0.7145432560519912, 0.06123756104564464, 0.002487841101525126, -0.0050918967341788725, -0.2832815729997478, -0.2932815729997478]]","[{""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.6838000034504125, ""baseline_objective"": -0.6428041693749381, ""nfev"": 177, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.6011555510580635, ""baseline_objective"": -0.5753741945975844, ""nfev"": 175, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}]"
+c,synthetic,CSSSP_FIR8_TUNED,3,,0.01,[],[],"[[1.0, 0.4752463204586843, 0.7667702751276964, 0.6593177746821471, -0.023587889814243618, -0.15759069229901734, -0.14229580330828281, -0.6738289763493702], [1.0, 0.3145774862051827, 0.7044502945515523, 0.4284445592969133, -0.01719447928892924, -0.3206212344231215, -0.13641844006039439, -0.7701241876268586]]","[{""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.7144483267978181, ""baseline_objective"": -0.6549387021382799, ""nfev"": 238, ""nit"": 4, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.6093089414932685, ""baseline_objective"": -0.5701561713709434, ""nfev"": 292, ""nit"": 5, ""message"": ""Optimization terminated successfully.""}]"
+c,synthetic,CSSSP_FIR8_TUNED,4,,0.01,[],[],"[[1.0, 0.3136704250446125, 0.5377663517083253, 0.5868735186805967, -0.29396609030613297, -0.2591204231189417, -0.1985486455417381, -0.7196253329250115], [1.0, 0.3686669767991623, 0.5642128399770469, 0.5579849769144537, -0.16229944037714697, -0.2941575855298881, -0.1478633368906589, -0.7921866724640219]]","[{""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.7072832452747765, ""baseline_objective"": -0.6440394955446685, ""nfev"": 233, ""nit"": 4, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.6212462155741469, ""baseline_objective"": -0.5766548166857995, ""nfev"": 234, ""nit"": 4, ""message"": ""Optimization terminated successfully.""}]"
+c,synthetic,FB_TRIAL_SHRINK_MIBIF,0,,,"[0, 0, 1, 1]","[0, 3, 4, 7]",[],[]
+c,synthetic,FB_TRIAL_SHRINK_MIBIF,1,,,"[0, 0, 1, 1]","[0, 3, 4, 7]",[],[]
+c,synthetic,FB_TRIAL_SHRINK_MIBIF,2,,,"[0, 0, 1, 1, 3, 3]","[0, 3, 4, 7, 12, 15]",[],[]
+c,synthetic,FB_TRIAL_SHRINK_MIBIF,3,,,"[0, 0, 1, 1]","[0, 3, 4, 7]",[],[]
+c,synthetic,FB_TRIAL_SHRINK_MIBIF,4,,,"[0, 0, 1, 1]","[0, 3, 4, 7]",[],[]
+d,synthetic,FBCSP_MIBIF,0,,,"[1, 1, 5, 5]","[4, 7, 20, 23]",[],[]
+d,synthetic,FBCSP_MIBIF,1,,,"[1, 1, 5, 5]","[4, 7, 20, 23]",[],[]
+d,synthetic,FBCSP_MIBIF,2,,,"[1, 1, 5, 5]","[4, 7, 20, 23]",[],[]
+d,synthetic,FBCSP_MIBIF,3,,,"[1, 1, 5, 5]","[4, 7, 20, 23]",[],[]
+d,synthetic,FBCSP_MIBIF,4,,,"[1, 1, 5, 5]","[4, 7, 20, 23]",[],[]
+d,synthetic,SBCSP_META,0,,,[],[],[],[]
+d,synthetic,SBCSP_META,1,,,[],[],[],[]
+d,synthetic,SBCSP_META,2,,,[],[],[],[]
+d,synthetic,SBCSP_META,3,,,[],[],[],[]
+d,synthetic,SBCSP_META,4,,,[],[],[],[]
+d,synthetic,CSSP_DELAY,0,4.0,,[],[],[],[]
+d,synthetic,CSSP_DELAY,1,9.0,,[],[],[],[]
+d,synthetic,CSSP_DELAY,2,13.0,,[],[],[],[]
+d,synthetic,CSSP_DELAY,3,14.0,,[],[],[],[]
+d,synthetic,CSSP_DELAY,4,1.0,,[],[],[],[]
+d,synthetic,CSSSP_FIR8_TUNED,0,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.6653449167488943, ""baseline_objective"": -0.6752112332661807, ""nfev"": 62, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.7220154327951508, ""baseline_objective"": -0.7302643613306793, ""nfev"": 58, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+d,synthetic,CSSSP_FIR8_TUNED,1,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.6585786803524993, ""baseline_objective"": -0.6675362660499212, ""nfev"": 61, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.7238108097235987, ""baseline_objective"": -0.7303817229725167, ""nfev"": 61, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+d,synthetic,CSSSP_FIR8_TUNED,2,,0.5,[],[],"[[1.0, -0.0010259677434123864, 0.004208067086261919, 0.00248908952683447, -0.0030272185989850785, 0.002807012094615204, 0.0002740605124590921, 0.30328157314807147], [1.0, -0.004038676057895388, 0.0029813587643680965, 0.0038140180814545763, -0.0014774237841101365, 0.001643557841074065, -0.003965058410043146, 0.2575157642437733]]","[{""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.6830835050818959, ""baseline_objective"": -0.6744574299344105, ""nfev"": 211, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.7310682695611103, ""baseline_objective"": -0.725226510300936, ""nfev"": 206, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}]"
+d,synthetic,CSSSP_FIR8_TUNED,3,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.6613753743025927, ""baseline_objective"": -0.668122139693922, ""nfev"": 61, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.7269567174668801, ""baseline_objective"": -0.7333239516719895, ""nfev"": 60, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+d,synthetic,CSSSP_FIR8_TUNED,4,,0.1,[],[],"[[1.0, -0.004642994916382573, 0.00590986404678831, 5.7585717191031144e-05, -0.00022208660749925557, -0.00139120433914257, 0.012148370577312474, 0.7131117018000841], [1.0, -0.00029115070913222213, 0.005611981613810199, -0.0019902112686495856, -0.0010102371110593394, 0.0019260908200200468, 0.010755851758685521, 0.6662411323886632]]","[{""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.7158658093537803, ""baseline_objective"": -0.6804326695852135, ""nfev"": 193, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.7557302718488733, ""baseline_objective"": -0.7268727161095233, ""nfev"": 195, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}]"
+d,synthetic,FB_TRIAL_SHRINK_MIBIF,0,,,"[1, 1, 5, 5]","[4, 7, 20, 23]",[],[]
+d,synthetic,FB_TRIAL_SHRINK_MIBIF,1,,,"[1, 1, 5, 5]","[4, 7, 20, 23]",[],[]
+d,synthetic,FB_TRIAL_SHRINK_MIBIF,2,,,"[1, 1, 5, 5]","[4, 7, 20, 23]",[],[]
+d,synthetic,FB_TRIAL_SHRINK_MIBIF,3,,,"[1, 1, 5, 5]","[4, 7, 20, 23]",[],[]
+d,synthetic,FB_TRIAL_SHRINK_MIBIF,4,,,"[1, 1, 5, 5]","[4, 7, 20, 23]",[],[]
+e,synthetic,FBCSP_MIBIF,0,,,"[0, 0, 1, 1, 4, 4]","[0, 3, 4, 7, 16, 19]",[],[]
+e,synthetic,FBCSP_MIBIF,1,,,"[1, 1, 4, 4]","[4, 7, 16, 19]",[],[]
+e,synthetic,FBCSP_MIBIF,2,,,"[0, 0, 1, 1, 4, 4]","[0, 3, 4, 7, 16, 19]",[],[]
+e,synthetic,FBCSP_MIBIF,3,,,"[0, 0, 1, 1, 4, 4]","[0, 3, 4, 7, 16, 19]",[],[]
+e,synthetic,FBCSP_MIBIF,4,,,"[0, 0, 1, 1, 4, 4]","[0, 3, 4, 7, 16, 19]",[],[]
+e,synthetic,SBCSP_META,0,,,[],[],[],[]
+e,synthetic,SBCSP_META,1,,,[],[],[],[]
+e,synthetic,SBCSP_META,2,,,[],[],[],[]
+e,synthetic,SBCSP_META,3,,,[],[],[],[]
+e,synthetic,SBCSP_META,4,,,[],[],[],[]
+e,synthetic,CSSP_DELAY,0,4.0,,[],[],[],[]
+e,synthetic,CSSP_DELAY,1,14.0,,[],[],[],[]
+e,synthetic,CSSP_DELAY,2,4.0,,[],[],[],[]
+e,synthetic,CSSP_DELAY,3,7.0,,[],[],[],[]
+e,synthetic,CSSP_DELAY,4,1.0,,[],[],[],[]
+e,synthetic,CSSSP_FIR8_TUNED,0,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.7160969657462423, ""baseline_objective"": -0.7273247223625193, ""nfev"": 62, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.744854681779727, ""baseline_objective"": -0.7583496853650751, ""nfev"": 62, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+e,synthetic,CSSSP_FIR8_TUNED,1,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.722277107691074, ""baseline_objective"": -0.7333011193835847, ""nfev"": 62, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.7517205895939014, ""baseline_objective"": -0.7640833179260373, ""nfev"": 62, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+e,synthetic,CSSSP_FIR8_TUNED,2,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.7188184190322894, ""baseline_objective"": -0.7299639771809547, ""nfev"": 62, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.7392224460398736, ""baseline_objective"": -0.7531244637645043, ""nfev"": 62, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+e,synthetic,CSSSP_FIR8_TUNED,3,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.727491085762696, ""baseline_objective"": -0.7356177213434564, ""nfev"": 63, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.747314677625362, ""baseline_objective"": -0.7609946056843162, ""nfev"": 62, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+e,synthetic,CSSSP_FIR8_TUNED,4,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.7144495438772355, ""baseline_objective"": -0.7252567226589816, ""nfev"": 62, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.7476061737394483, ""baseline_objective"": -0.7601541138712465, ""nfev"": 62, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+e,synthetic,FB_TRIAL_SHRINK_MIBIF,0,,,"[0, 0, 1, 1, 4, 4]","[0, 3, 4, 7, 16, 19]",[],[]
+e,synthetic,FB_TRIAL_SHRINK_MIBIF,1,,,"[1, 1, 4, 4]","[4, 7, 16, 19]",[],[]
+e,synthetic,FB_TRIAL_SHRINK_MIBIF,2,,,"[0, 0, 1, 1, 4, 4]","[0, 3, 4, 7, 16, 19]",[],[]
+e,synthetic,FB_TRIAL_SHRINK_MIBIF,3,,,"[0, 0, 1, 1, 4, 4]","[0, 3, 4, 7, 16, 19]",[],[]
+e,synthetic,FB_TRIAL_SHRINK_MIBIF,4,,,"[0, 0, 1, 1, 4, 4]","[0, 3, 4, 7, 16, 19]",[],[]
+f,human,FBCSP_MIBIF,0,,,"[0, 0, 0, 0, 1, 1, 3, 3]","[0, 1, 2, 3, 4, 7, 13, 14]",[],[]
+f,human,FBCSP_MIBIF,1,,,"[0, 0, 0, 0, 1, 1, 1, 1]","[0, 1, 2, 3, 4, 5, 6, 7]",[],[]
+f,human,FBCSP_MIBIF,2,,,"[0, 0, 0, 0, 1, 1, 3, 3]","[0, 1, 2, 3, 4, 7, 13, 14]",[],[]
+f,human,FBCSP_MIBIF,3,,,"[0, 0, 0, 0, 1, 1, 3, 3]","[0, 1, 2, 3, 5, 6, 13, 14]",[],[]
+f,human,FBCSP_MIBIF,4,,,"[0, 0, 0, 0, 1, 1]","[0, 1, 2, 3, 4, 7]",[],[]
+f,human,SBCSP_META,0,,,[],[],[],[]
+f,human,SBCSP_META,1,,,[],[],[],[]
+f,human,SBCSP_META,2,,,[],[],[],[]
+f,human,SBCSP_META,3,,,[],[],[],[]
+f,human,SBCSP_META,4,,,[],[],[],[]
+f,human,CSSP_DELAY,0,14.0,,[],[],[],[]
+f,human,CSSP_DELAY,1,2.0,,[],[],[],[]
+f,human,CSSP_DELAY,2,3.0,,[],[],[],[]
+f,human,CSSP_DELAY,3,7.0,,[],[],[],[]
+f,human,CSSP_DELAY,4,2.0,,[],[],[],[]
+f,human,CSSSP_FIR8_TUNED,0,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.7696062712505679, ""baseline_objective"": -0.7827313507925376, ""nfev"": 57, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.5579711619098668, ""baseline_objective"": -0.5691696743074725, ""nfev"": 55, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+f,human,CSSSP_FIR8_TUNED,1,,0.01,[],[],"[[1.0, 0.1465767558163473, 1.044380887484559, 0.8751759761718089, 0.1660023046168005, 0.3571463010836299, 0.05857486577667144, -0.3971189378976247], [1.0, -0.0010999442331917928, 1.1008334414677095, 0.5531930598791417, 0.5695563451832457, 0.5157197706541012, 0.2833595008024706, 0.09759114517071886]]","[{""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.7735331999981676, ""baseline_objective"": -0.7148498314610227, ""nfev"": 170, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.9644253393310619, ""baseline_objective"": -0.9454068156673395, ""nfev"": 157, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}]"
+f,human,CSSSP_FIR8_TUNED,2,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.767832743118579, ""baseline_objective"": -0.7821661230160885, ""nfev"": 57, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.5693273914735258, ""baseline_objective"": -0.5793688720878339, ""nfev"": 55, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+f,human,CSSSP_FIR8_TUNED,3,,0.0,[],[],"[[1.0, 0.5318678184847795, 1.18048651498612, 1.1891396697939445, 1.1771661509973348, 0.9634409787971261, 0.7550599154956641, 0.6334368540005045], [1.0, 0.5292378265639138, 1.1845069196046516, 1.18048651498612, 0.7451125696925629, 0.5593502317827022, 0.46924169864374293, -0.22393802704369528]]","[{""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.9917662094748296, ""baseline_objective"": -0.9836586450299066, ""nfev"": 119, ""nit"": 2, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.6102404228432067, ""baseline_objective"": -0.5761803662432099, ""nfev"": 186, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}]"
+f,human,CSSSP_FIR8_TUNED,4,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.7696386983496706, ""baseline_objective"": -0.7825658303240548, ""nfev"": 57, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.5625988242080209, ""baseline_objective"": -0.5721881818811699, ""nfev"": 55, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+f,human,FB_TRIAL_SHRINK_MIBIF,0,,,"[0, 0, 0, 0, 1, 1, 3, 3]","[0, 1, 2, 3, 4, 7, 13, 14]",[],[]
+f,human,FB_TRIAL_SHRINK_MIBIF,1,,,"[0, 0, 1, 1, 1, 1, 2, 2]","[1, 2, 4, 5, 6, 7, 9, 10]",[],[]
+f,human,FB_TRIAL_SHRINK_MIBIF,2,,,"[0, 0, 0, 0, 1, 1, 3, 3]","[0, 1, 2, 3, 4, 7, 13, 14]",[],[]
+f,human,FB_TRIAL_SHRINK_MIBIF,3,,,"[0, 0, 0, 0, 1, 1, 3, 3]","[0, 1, 2, 3, 5, 6, 13, 14]",[],[]
+f,human,FB_TRIAL_SHRINK_MIBIF,4,,,"[0, 0, 0, 0, 1, 1]","[0, 1, 2, 3, 4, 7]",[],[]
+g,human,FBCSP_MIBIF,0,,,"[0, 0, 0, 0, 3, 3, 3, 3]","[0, 1, 2, 3, 12, 13, 14, 15]",[],[]
+g,human,FBCSP_MIBIF,1,,,"[0, 0, 0, 0, 3, 3, 3, 3]","[0, 1, 2, 3, 12, 13, 14, 15]",[],[]
+g,human,FBCSP_MIBIF,2,,,"[0, 0, 3, 3, 4, 4]","[1, 2, 12, 15, 16, 19]",[],[]
+g,human,FBCSP_MIBIF,3,,,"[0, 0, 2, 2, 3, 3, 3, 3]","[0, 3, 9, 10, 12, 13, 14, 15]",[],[]
+g,human,FBCSP_MIBIF,4,,,"[0, 0, 3, 3, 3, 3, 5, 5]","[1, 2, 12, 13, 14, 15, 20, 23]",[],[]
+g,human,SBCSP_META,0,,,[],[],[],[]
+g,human,SBCSP_META,1,,,[],[],[],[]
+g,human,SBCSP_META,2,,,[],[],[],[]
+g,human,SBCSP_META,3,,,[],[],[],[]
+g,human,SBCSP_META,4,,,[],[],[],[]
+g,human,CSSP_DELAY,0,8.0,,[],[],[],[]
+g,human,CSSP_DELAY,1,1.0,,[],[],[],[]
+g,human,CSSP_DELAY,2,13.0,,[],[],[],[]
+g,human,CSSP_DELAY,3,13.0,,[],[],[],[]
+g,human,CSSP_DELAY,4,6.0,,[],[],[],[]
+g,human,CSSSP_FIR8_TUNED,0,,0.0,[],[],"[[1.0, 0.40018447149520986, 1.1844958176997478, 1.1328407731290642, 0.9105550315189024, 0.772210154611774, 0.5195738855507395, 0.16981826259538765], [1.0, 0.6334368540005045, 1.18048651498612, 1.1802015833385178, 1.0308787377899822, 0.8570888660828533, 0.5810950248041267, 0.20031758200574812]]","[{""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.9065387182550932, ""baseline_objective"": -0.8419865355097096, ""nfev"": 174, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.8066019973952612, ""baseline_objective"": -0.7626509640421258, ""nfev"": 117, ""nit"": 2, ""message"": ""Optimization terminated successfully.""}]"
+g,human,CSSSP_FIR8_TUNED,1,,0.1,[],[],"[[1.0, -0.00440561802108267, 0.7665043684097503, 0.23849676223426286, 0.006139913837528526, 0.0010153442769931728, -0.10011023735962905, -0.19868649172653952], [1.0, 0.001966539277622876, 0.543036856057041, 0.2595123514333158, 0.0026446203405081775, -0.00010698021235579745, -0.004389168988314953, -0.37188462976360753]]","[{""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.8705675304576878, ""baseline_objective"": -0.8328003378584843, ""nfev"": 175, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.8078010912680231, ""baseline_objective"": -0.7807235439309343, ""nfev"": 175, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}]"
+g,human,CSSSP_FIR8_TUNED,2,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.8297620749334391, ""baseline_objective"": -0.8416143969126277, ""nfev"": 58, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.7512957273893535, ""baseline_objective"": -0.7617619253308343, ""nfev"": 58, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+g,human,CSSSP_FIR8_TUNED,3,,5.0,[],[],"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]","[{""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.8208727418641268, ""baseline_objective"": -0.8272863679560002, ""nfev"": 62, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": false, ""baseline_fallback"": true, ""objective"": -0.7643443116541683, ""baseline_objective"": -0.7753118126891352, ""nfev"": 60, ""nit"": 1, ""message"": ""Optimization terminated successfully.""}]"
+g,human,CSSSP_FIR8_TUNED,4,,0.0,[],[],"[[1.0, 0.44966489342078797, 1.1896266217020646, 1.175465168424603, 0.8508845621922052, 0.7567824608364716, 0.46746630225356345, 0.08365348554036454], [1.0, -1.1685973802047531, 1.1996004956073065, -0.06543271531474211, -0.2083175551513222, 0.19047681006623532, 0.2963103413866544, -0.2594331697099148]]","[{""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.8970173370024597, ""baseline_objective"": -0.8362378201520726, ""nfev"": 177, ""nit"": 3, ""message"": ""Optimization terminated successfully.""}, {""success"": true, ""accepted_optimized"": true, ""baseline_fallback"": false, ""objective"": -0.9214867209532239, ""baseline_objective"": -0.7950175311269359, ""nfev"": 322, ""nit"": 5, ""message"": ""Optimization terminated successfully.""}]"
+g,human,FB_TRIAL_SHRINK_MIBIF,0,,,"[0, 0, 0, 0, 3, 3, 3, 3]","[0, 1, 2, 3, 12, 13, 14, 15]",[],[]
+g,human,FB_TRIAL_SHRINK_MIBIF,1,,,"[0, 0, 0, 0, 3, 3, 3, 3]","[0, 1, 2, 3, 12, 13, 14, 15]",[],[]
+g,human,FB_TRIAL_SHRINK_MIBIF,2,,,"[0, 0, 0, 0, 3, 3]","[0, 1, 2, 3, 12, 15]",[],[]
+g,human,FB_TRIAL_SHRINK_MIBIF,3,,,"[0, 0, 3, 3, 3, 3]","[0, 3, 12, 13, 14, 15]",[],[]
+g,human,FB_TRIAL_SHRINK_MIBIF,4,,,"[0, 0, 0, 0, 3, 3, 3, 3]","[0, 1, 2, 3, 12, 13, 14, 15]",[],[]

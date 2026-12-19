@@ -1,12 +1,12 @@
 # Brain-computer interfaces
 
-The first study uses scalp EEG from BCI Competition IV Dataset 1 to compare common spatial patterns (CSP) and statistical classifiers for binary motor imagery. Its four completed notebooks, supporting Python code, numerical results and figures are available below. The table lists the datasets and methods for each study.
+Studies in brain-computer interfaces using EEG, electrocorticography and intracortical recordings. The motor imagery study compares spatial filtering, spectral features and electrode selection on a common EEG dataset. Six notebooks, including their numerical results and figures, are available.
 
 ## Projects
 
 | Project | Data | Methods and scope | Status |
 | --- | --- | --- | --- |
-| [01 - Motor Imagery and Spatial Filtering](01%20-%20Motor%20Imagery%20and%20Spatial%20Filtering/) | BCI Competition IV-1 | CSP, covariance regularization, calibration size and classifier comparison | Notebooks 00–03 available |
+| [01 - Motor Imagery and Spatial Filtering](01%20-%20Motor%20Imagery%20and%20Spatial%20Filtering/) | BCI Competition IV-1 | CSP, covariance regularization, filter banks, temporal filters, sparse CSP and electrode selection | Notebooks 00–05 available |
 | [02 - Riemannian Geometry and Adaptive EEG Decoding](02%20-%20Riemannian%20Geometry%20and%20Adaptive%20EEG%20Decoding/) | BCI Competition IV-2a | SPD covariance geometry, tangent-space models, session and subject transfer | - |
 | [03 - Event Related Potentials and P300 Communication](03%20-%20Event%20Related%20Potentials%20and%20P300%20Communication/) | BNCI2014_009 | ERP discrimination, xDAWN, character selection and sequential stopping | - |
 | [04 - SSVEP and Frequency Encoded Brain Interfaces](04%20-%20SSVEP%20and%20Frequency%20Encoded%20Brain%20Interfaces/) | Wang2016 | Harmonic reference signals, CCA, filter-bank CCA and TRCA | - |
@@ -18,7 +18,7 @@ The first study uses scalp EEG from BCI Competition IV Dataset 1 to compare comm
 
 ## Motor imagery
 
-[Project 01](01%20-%20Motor%20Imagery%20and%20Spatial%20Filtering/) includes calibration data preparation, EEG preprocessing and quality control, classical CSP, and regularized CSP. The analyses use nested within-recording trial splits, with results from the four human participants reported separately from the three artificial recordings. Notebooks 04–08 are not yet published.
+[Project 01](01%20-%20Motor%20Imagery%20and%20Spatial%20Filtering/) examines how the choice of spatial filter, frequency band and electrode set affects binary motor imagery decoding. Classical CSP serves as the reference for regularized, spectral and sparse variants. The comparisons use nested within-recording trial splits and a common registry of 30 classifiers. The four human recordings are reported separately from the three artificial recordings.
 
 ## Related repositories
 

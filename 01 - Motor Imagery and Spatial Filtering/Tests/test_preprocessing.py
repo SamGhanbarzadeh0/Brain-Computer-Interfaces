@@ -123,7 +123,7 @@ def test_marker_alignment():
 
 
 def test_saved_preprocessed_caches():
-    if not RESULTS.is_dir():
+    if not (RESULTS / "Cached Epochs").is_dir():
         import pytest
         pytest.skip("Run Notebook 01 to create preprocessed epochs.")
     subject_qc = pd.read_csv(RESULTS / "N01_BCI_MI_Subject_QC.csv")

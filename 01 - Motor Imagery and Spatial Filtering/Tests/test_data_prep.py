@@ -138,7 +138,7 @@ def test_split_builders():
 
 
 def test_saved_data():
-    if not RESULTS.is_dir():
+    if not (RESULTS / "Cached Epochs").is_dir():
         import pytest
         pytest.skip("Run Notebook 00 to create the calibration caches.")
     records = {}
